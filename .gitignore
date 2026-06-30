@@ -1,0 +1,21 @@
+.venv
+
+# ignore go files
+vendor
+
+# database files
+*.db
+
+# quarantined duplicates
+.imgdedupe-trash/
+
+# built binaries
+/imgdedupe
+/imgdedupe-gui
+
+# release artifacts
+/dist/
+
+# packaging inputs live here; re-include them (repo-root ignores /**/build/)
+!/build/
+!/build/**
